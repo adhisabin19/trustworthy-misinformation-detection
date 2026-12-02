@@ -9,3 +9,5 @@ pydantic
 safetensors
 shap
 lime
+requests==2.34.2
+trafilatura==2.4.0

@@ -1,0 +1,460 @@
+{
+    "project": "TrustFact",
+    "research_phase": "Week 7 Final Evaluation",
+    "export_date": "2026-12-02T20:36:13.934949+00:00",
+    "frozen_model": {
+        "name": "DistilBERT V1",
+        "temperature": 1.429501592373375,
+        "threshold": 0.275,
+        "max_length": 128,
+        "labels": [
+            "pants-fire",
+            "false",
+            "barely-true",
+            "half-true",
+            "mostly-true",
+            "true"
+        ]
+    },
+    "held_out_test": {
+        "samples": 1267,
+        "correct": 368,
+        "accuracy": 0.2904498816101026,
+        "macro_f1": 0.277672275432002,
+        "ece": 0.008502666545177704,
+        "accepted": 759,
+        "abstained": 508,
+        "coverage": 0.5990528808208366,
+        "selective_accuracy": 0.310935441370224,
+        "truncated_statements": 2
+    },
+    "matched_benchmark": {
+        "partition": "validation",
+        "samples": 300,
+        "samples_per_class": 50,
+        "sampling_seed": 2026,
+        "results": [
+            {
+                "Model": "TrustFact DistilBERT V1",
+                "Samples": 300,
+                "Correct": 86,
+                "Accuracy": 0.2866666666666667,
+                "Macro-Precision": 0.31757542676290673,
+                "Macro-Recall": 0.2866666666666667,
+                "Macro-F1": 0.2830073836031086,
+                "Weighted-F1": 0.2830073836031086,
+                "Mean Ordinal Error": 1.26,
+                "Within One Step": 0.66,
+                "Weighted Kappa": 0.45169385194479317
+            },
+            {
+                "Model": "ChatGPT",
+                "Samples": 300,
+                "Correct": 94,
+                "Accuracy": 0.31333333333333335,
+                "Macro-Precision": 0.3714202786377709,
+                "Macro-Recall": 0.3133333333333333,
+                "Macro-F1": 0.31924913918513426,
+                "Weighted-F1": 0.3192491391851343,
+                "Mean Ordinal Error": 1.0533333333333332,
+                "Within One Step": 0.75,
+                "Weighted Kappa": 0.6075949367088608
+            },
+            {
+                "Model": "Claude",
+                "Samples": 300,
+                "Correct": 81,
+                "Accuracy": 0.27,
+                "Macro-Precision": 0.39369093511605596,
+                "Macro-Recall": 0.27,
+                "Macro-F1": 0.26104339630062556,
+                "Weighted-F1": 0.26104339630062556,
+                "Mean Ordinal Error": 1.2666666666666666,
+                "Within One Step": 0.6133333333333333,
+                "Weighted Kappa": 0.4597855227882036
+            }
+        ],
+        "abstention": [
+            {
+                "Threshold": 0.275,
+                "Total": 300,
+                "Accepted": 171,
+                "Abstained": 129,
+                "Coverage": 0.57,
+                "Abstention Rate": 0.43,
+                "Full Accuracy": 0.2866666666666667,
+                "Selective Accuracy": 0.3216374269005848,
+                "Selective Macro-F1": 0.3195912718704228,
+                "Selective Risk": 0.6783625730994152,
+                "Accuracy Improvement (pp)": 3.4970760233918097
+            }
+        ]
+    },
+    "statistical_analysis": {
+        "method": "Paired percentile bootstrap",
+        "resamples": 2000,
+        "seed": 42,
+        "confidence_level": 0.95,
+        "multiple_comparison_adjustment": false,
+        "comparisons": [
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "ChatGPT",
+                "Metric": "Accuracy",
+                "Difference": -0.026666666666666672,
+                "CI Lower": -0.09675,
+                "CI Upper": 0.043333333333333335,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "ChatGPT",
+                "Metric": "Macro-F1",
+                "Difference": -0.036241755582025637,
+                "CI Lower": -0.10423680871898687,
+                "CI Upper": 0.032930593429537074,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "ChatGPT",
+                "Metric": "Mean Ordinal Error",
+                "Difference": 0.20666666666666678,
+                "CI Lower": 0.050000000000000044,
+                "CI Upper": 0.3700833333333329,
+                "CI Excludes Zero": true
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "ChatGPT",
+                "Metric": "Within One Step",
+                "Difference": -0.08999999999999997,
+                "CI Lower": -0.15341666666666665,
+                "CI Upper": -0.023333333333333317,
+                "CI Excludes Zero": true
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "ChatGPT",
+                "Metric": "Weighted Kappa",
+                "Difference": -0.1559010847640676,
+                "CI Lower": -0.2648957330423729,
+                "CI Upper": -0.04798183201417381,
+                "CI Excludes Zero": true
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "Claude",
+                "Metric": "Accuracy",
+                "Difference": 0.016666666666666663,
+                "CI Lower": -0.05000000000000002,
+                "CI Upper": 0.08666666666666664,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "Claude",
+                "Metric": "Macro-F1",
+                "Difference": 0.021963987302483057,
+                "CI Lower": -0.04205249726412762,
+                "CI Upper": 0.09004928412791256,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "Claude",
+                "Metric": "Mean Ordinal Error",
+                "Difference": -0.006666666666666599,
+                "CI Lower": -0.16999999999999993,
+                "CI Upper": 0.1499999999999999,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "Claude",
+                "Metric": "Within One Step",
+                "Difference": 0.046666666666666745,
+                "CI Lower": -0.020000000000000018,
+                "CI Upper": 0.12,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "TrustFact DistilBERT V1",
+                "Model B": "Claude",
+                "Metric": "Weighted Kappa",
+                "Difference": -0.008091670843410448,
+                "CI Lower": -0.12306688315424527,
+                "CI Upper": 0.10419118625886475,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "ChatGPT",
+                "Model B": "Claude",
+                "Metric": "Accuracy",
+                "Difference": 0.043333333333333335,
+                "CI Lower": -0.023333333333333317,
+                "CI Upper": 0.10999999999999999,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "ChatGPT",
+                "Model B": "Claude",
+                "Metric": "Macro-F1",
+                "Difference": 0.05820574288450869,
+                "CI Lower": -0.0049515699106669805,
+                "CI Upper": 0.11990134781270088,
+                "CI Excludes Zero": false
+            },
+            {
+                "Model A": "ChatGPT",
+                "Model B": "Claude",
+                "Metric": "Mean Ordinal Error",
+                "Difference": -0.21333333333333337,
+                "CI Lower": -0.3367500000000001,
+                "CI Upper": -0.08333333333333326,
+                "CI Excludes Zero": true
+            },
+            {
+                "Model A": "ChatGPT",
+                "Model B": "Claude",
+                "Metric": "Within One Step",
+                "Difference": 0.13666666666666671,
+                "CI Lower": 0.07333333333333336,
+                "CI Upper": 0.19666666666666666,
+                "CI Excludes Zero": true
+            },
+            {
+                "Model A": "ChatGPT",
+                "Model B": "Claude",
+                "Metric": "Weighted Kappa",
+                "Difference": 0.14780941392065716,
+                "CI Lower": 0.06845737704218861,
+                "CI Upper": 0.22373269603360577,
+                "CI Excludes Zero": true
+            }
+        ]
+    },
+    "robustness": {
+        "statement_length": [
+            {
+                "Length Group": "Short (1-10 words)",
+                "Samples": 190,
+                "Accuracy": 0.3,
+                "Macro-F1": 0.28440535019039065,
+                "Mean Confidence": 0.3123471140861511,
+                "ECE": 0.04857369708387474,
+                "Coverage": 0.6526315789473685,
+                "Accepted": 124,
+                "Selective Accuracy": 0.31451612903225806,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Length Group": "Medium (11-20 words)",
+                "Samples": 672,
+                "Accuracy": 0.29910714285714285,
+                "Macro-F1": 0.2872915400026231,
+                "Mean Confidence": 0.2877621054649353,
+                "ECE": 0.020827784402562055,
+                "Coverage": 0.5922619047619048,
+                "Accepted": 398,
+                "Selective Accuracy": 0.31909547738693467,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Length Group": "Long (21-30 words)",
+                "Samples": 322,
+                "Accuracy": 0.2732919254658385,
+                "Macro-F1": 0.24618574824117653,
+                "Mean Confidence": 0.28441110253334045,
+                "ECE": 0.02606646235314957,
+                "Coverage": 0.5745341614906833,
+                "Accepted": 185,
+                "Selective Accuracy": 0.2864864864864865,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Length Group": "Very long (31+ words)",
+                "Samples": 83,
+                "Accuracy": 0.26506024096385544,
+                "Macro-F1": 0.21701512046978846,
+                "Mean Confidence": 0.284981369972229,
+                "ECE": 0.0444207317139729,
+                "Coverage": 0.6265060240963856,
+                "Accepted": 52,
+                "Selective Accuracy": 0.3269230769230769,
+                "Truncation Rate": 0.024096385542168676
+            }
+        ],
+        "political_affiliation": [
+            {
+                "Political Affiliation": "republican",
+                "Samples": 571,
+                "Accuracy": 0.287215411558669,
+                "Macro-F1": 0.248287411387724,
+                "Mean Confidence": 0.2925422489643097,
+                "ECE": 0.041943630226439245,
+                "Coverage": 0.6112084063047285,
+                "Accepted": 349,
+                "Selective Accuracy": 0.2922636103151863,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Political Affiliation": "democrat",
+                "Samples": 406,
+                "Accuracy": 0.3078817733990148,
+                "Macro-F1": 0.28920962450328375,
+                "Mean Confidence": 0.29173633456230164,
+                "ECE": 0.05181581420557839,
+                "Coverage": 0.6157635467980296,
+                "Accepted": 250,
+                "Selective Accuracy": 0.34,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Political Affiliation": "none",
+                "Samples": 214,
+                "Accuracy": 0.24766355140186916,
+                "Macro-F1": 0.2483444932911709,
+                "Mean Confidence": 0.28375378251075745,
+                "ECE": 0.06881264283835331,
+                "Coverage": 0.5373831775700935,
+                "Accepted": 115,
+                "Selective Accuracy": 0.2782608695652174,
+                "Truncation Rate": 0.009345794392523364
+            }
+        ],
+        "topic": [
+            {
+                "Topic": "economy",
+                "Samples": 134,
+                "Accuracy": 0.3283582089552239,
+                "Macro-F1": 0.25235130503672704,
+                "Mean Confidence": 0.30532562732696533,
+                "ECE": 0.030648169455243575,
+                "Coverage": 0.746268656716418,
+                "Accepted": 100,
+                "Selective Accuracy": 0.33,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "health-care",
+                "Samples": 128,
+                "Accuracy": 0.3125,
+                "Macro-F1": 0.27832038849957996,
+                "Mean Confidence": 0.29236143827438354,
+                "ECE": 0.02782685309648515,
+                "Coverage": 0.6640625,
+                "Accepted": 85,
+                "Selective Accuracy": 0.32941176470588235,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "taxes",
+                "Samples": 110,
+                "Accuracy": 0.3090909090909091,
+                "Macro-F1": 0.2513171378159937,
+                "Mean Confidence": 0.29475218057632446,
+                "ECE": 0.04214273311875083,
+                "Coverage": 0.6818181818181818,
+                "Accepted": 75,
+                "Selective Accuracy": 0.32,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "federal-budget",
+                "Samples": 95,
+                "Accuracy": 0.3263157894736842,
+                "Macro-F1": 0.2581115779645191,
+                "Mean Confidence": 0.2976270020008087,
+                "ECE": 0.05973129115606608,
+                "Coverage": 0.7052631578947368,
+                "Accepted": 67,
+                "Selective Accuracy": 0.34328358208955223,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "jobs",
+                "Samples": 94,
+                "Accuracy": 0.32978723404255317,
+                "Macro-F1": 0.2875081345669581,
+                "Mean Confidence": 0.30252373218536377,
+                "ECE": 0.062344215810298906,
+                "Coverage": 0.7340425531914894,
+                "Accepted": 69,
+                "Selective Accuracy": 0.3188405797101449,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "education",
+                "Samples": 94,
+                "Accuracy": 0.30851063829787234,
+                "Macro-F1": 0.24406520938612034,
+                "Mean Confidence": 0.29799166321754456,
+                "ECE": 0.0422424260289111,
+                "Coverage": 0.6595744680851063,
+                "Accepted": 62,
+                "Selective Accuracy": 0.3870967741935484,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "state-budget",
+                "Samples": 91,
+                "Accuracy": 0.3076923076923077,
+                "Macro-F1": 0.2185122267669438,
+                "Mean Confidence": 0.2963528037071228,
+                "ECE": 0.0524476679799321,
+                "Coverage": 0.6373626373626373,
+                "Accepted": 58,
+                "Selective Accuracy": 0.3620689655172414,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "elections",
+                "Samples": 84,
+                "Accuracy": 0.2619047619047619,
+                "Macro-F1": 0.22708493057330267,
+                "Mean Confidence": 0.2850778102874756,
+                "ECE": 0.03904999065257255,
+                "Coverage": 0.5357142857142857,
+                "Accepted": 45,
+                "Selective Accuracy": 0.24444444444444444,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "candidates-biography",
+                "Samples": 83,
+                "Accuracy": 0.20481927710843373,
+                "Macro-F1": 0.1830217663550997,
+                "Mean Confidence": 0.2813425362110138,
+                "ECE": 0.07731288061084517,
+                "Coverage": 0.5060240963855421,
+                "Accepted": 42,
+                "Selective Accuracy": 0.2619047619047619,
+                "Truncation Rate": 0.0
+            },
+            {
+                "Topic": "foreign-policy",
+                "Samples": 70,
+                "Accuracy": 0.2571428571428571,
+                "Macro-F1": 0.23317238317238317,
+                "Mean Confidence": 0.28574317693710327,
+                "ECE": 0.029149828212601793,
+                "Coverage": 0.5571428571428572,
+                "Accepted": 39,
+                "Selective Accuracy": 0.28205128205128205,
+                "Truncation Rate": 0.014285714285714285
+            }
+        ]
+    },
+    "limitations": [
+        "Matched LLM benchmark uses validation data.",
+        "Possible LLM pretraining contamination.",
+        "Original blind protocol not independently audited.",
+        "Ordinal labels treated as equally spaced.",
+        "Bootstrap intervals not adjusted for multiple comparisons.",
+        "Subgroup analyses are exploratory.",
+        "Topic groups may overlap.",
+        "No independent cross-domain evaluation.",
+        "No external evidence retrieval."
+    ]
+}

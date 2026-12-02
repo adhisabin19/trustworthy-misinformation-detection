@@ -62,3 +62,8 @@ pytorch_model.bin
 
 # Accidental terminal output file
 /bject Name, Length
+# Local backups and temporary files
+*.bak
+__pycache__/
+.venv/
+.ipynb_checkpoints/

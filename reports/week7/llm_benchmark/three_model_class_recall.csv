@@ -1,0 +1,19 @@
+Model,Class,Recall
+TrustFact DistilBERT V1,pants-fire,0.22
+TrustFact DistilBERT V1,false,0.44
+TrustFact DistilBERT V1,barely-true,0.16
+TrustFact DistilBERT V1,half-true,0.3
+TrustFact DistilBERT V1,mostly-true,0.36
+TrustFact DistilBERT V1,true,0.24
+ChatGPT,pants-fire,0.34
+ChatGPT,false,0.18
+ChatGPT,barely-true,0.24
+ChatGPT,half-true,0.22
+ChatGPT,mostly-true,0.54
+ChatGPT,true,0.36
+Claude,pants-fire,0.32
+Claude,false,0.36
+Claude,barely-true,0.04
+Claude,half-true,0.3
+Claude,mostly-true,0.46
+Claude,true,0.14

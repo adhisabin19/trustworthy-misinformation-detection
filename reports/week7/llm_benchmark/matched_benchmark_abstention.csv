@@ -1,0 +1,2 @@
+Threshold,Total,Accepted,Abstained,Coverage,Abstention Rate,Full Accuracy,Selective Accuracy,Selective Macro-F1,Selective Risk,Accuracy Improvement (pp)
+0.275,300,171,129,0.57,0.43,0.2866666666666667,0.3216374269005848,0.3195912718704228,0.6783625730994152,3.4970760233918097
